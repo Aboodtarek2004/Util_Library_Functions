@@ -1,0 +1,62 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USER\\source\\repos\\Util_Library\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{94BE6E74-E0E5-44DD-B8A0-21D1D772701A}|Util_Library\\Util_Library.vcxproj|C:\\Users\\USER\\source\\repos\\Util_Library\\Util_Library\\Util_Library.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{94BE6E74-E0E5-44DD-B8A0-21D1D772701A}|Util_Library\\Util_Library.vcxproj|solutionrelative:Util_Library\\Util_Library.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94BE6E74-E0E5-44DD-B8A0-21D1D772701A}|Util_Library\\Util_Library.vcxproj|C:\\Users\\USER\\source\\repos\\Util_Library\\Util_Library\\clsUtil.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{94BE6E74-E0E5-44DD-B8A0-21D1D772701A}|Util_Library\\Util_Library.vcxproj|solutionrelative:Util_Library\\clsUtil.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "clsUtil.h",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Util_Library\\Util_Library\\clsUtil.h",
+              "RelativeDocumentMoniker": "Util_Library\\clsUtil.h",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Util_Library\\Util_Library\\clsUtil.h",
+              "RelativeToolTip": "Util_Library\\clsUtil.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-06-09T16:44:51.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Util_Library.cpp",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\Util_Library\\Util_Library\\Util_Library.cpp",
+              "RelativeDocumentMoniker": "Util_Library\\Util_Library.cpp",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\Util_Library\\Util_Library\\Util_Library.cpp",
+              "RelativeToolTip": "Util_Library\\Util_Library.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-09T16:43:21.314Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
